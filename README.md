@@ -1,5 +1,7 @@
 # DIVA / Interactive Systems Lab
 
+[Browse the portfolio and browser demos](https://d0naithani.github.io/interactive-finance-portfolio/)
+
 Four interactive portfolio projects powered by a real Python FastAPI and pandas backend. The browser requests calculated results and CSV reports from the API; no analytics results are hardcoded in JavaScript.
 
 **All organisations, investors, transactions and metrics are synthetic. These are independent portfolio demonstrations, not commissioned client deliverables.**
@@ -18,6 +20,14 @@ Four interactive portfolio projects powered by a real Python FastAPI and pandas 
 Follow a fictional deal from investor commitments through wire reconciliation, signature tracking, AI-assisted follow-up and close. Integer-cent checks flag short wires and duplicate references. The operator approves the exact draft text before a simulated send.
 
 Angel Desk runs separately with Python and SQLite. Drafting can use Apple Intelligence on a supported Mac or a ChatGPT prompt handoff. The demo data is fictional.
+
+## Browser demos
+
+| Project | What to try | Source |
+|---|---|---|
+| Pre-Trade Control Lab | Compare an eligible order with oversized, off-market and restricted examples. | [Demo source](docs/pre-trade.js) |
+| DCF Valuation Lab | Change cash-flow assumptions and compare enterprise value across WACC and terminal growth. | [Demo source](docs/valuation.js) |
+| Outreach Review | Approve sample drafts and inspect the batch simulation timeline. | [Demo source](docs/outreach.html) |
 
 ## Run locally
 

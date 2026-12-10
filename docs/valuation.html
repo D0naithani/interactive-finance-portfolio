@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>DCF Valuation Lab · Diva Naithani</title><link rel="stylesheet" href="style.css"><script src="valuation.js" defer></script></head>
+<body><header><nav><a href="./">← Portfolio</a><span class="kicker">Corporate finance</span></nav></header>
+<main>
+<section class="hero"><p class="kicker">Fictional software business</p><h1>DCF Valuation Lab</h1><p>Value a business from five years of projected free cash flow. Change the assumptions and see the effect on enterprise value and the sensitivity grid.</p></section>
+<div class="stack">
+<section class="panel"><h2>Valuation assumptions</h2>
+<form id="assumptions"><div class="fields">
+<label>Starting revenue ($m)<input name="revenue" type="number" min="0.01" max="1000000" step="0.01" value="20" required></label>
+<label>Annual revenue growth (%)<input name="growth" type="number" min="-90" max="100" step="0.1" value="12" required></label>
+<label>Free cash flow margin (%)<input name="margin" type="number" min="0" max="100" step="0.1" value="18" required></label>
+<label>WACC (%)<input name="wacc" type="number" min="1.1" max="40" step="0.1" value="11" required></label>
+<label>Terminal growth (%)<input name="terminal" type="number" min="-5" max="20" step="0.1" value="3" required></label>
+</div><p><button class="primary">Recalculate</button></p></form>
+<p class="output" id="valuation" role="status" aria-live="polite"></p></section>
+<div class="grid"><section class="panel"><h2>Discounted cash flows</h2><div class="scroll"><table><thead><tr><th>Year</th><th>Revenue</th><th>Free cash flow</th><th>Present value</th></tr></thead><tbody id="cash-flows"></tbody></table></div></section>
+<section class="panel"><h2>Enterprise value sensitivity</h2><p class="muted">Rows show WACC. Columns show terminal growth.</p><div class="scroll"><table id="sensitivity"></table></div><small>Cells require WACC to exceed terminal growth.</small></section></div>
+<section class="panel"><h2>Model mechanics</h2><p>Projected revenue grows at a fixed annual rate. Free cash flow uses a constant margin, and each year is discounted at year-end. Terminal value uses year-six cash flow divided by WACC minus terminal growth. Enterprise value adds the present values of the five years and the terminal value.</p></section>
+</div></main><footer>All figures use illustrative assumptions.</footer></body></html>
