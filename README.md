@@ -29,6 +29,15 @@ Angel Desk runs separately with Python and SQLite. Drafting can use Apple Intell
 | DCF Valuation Lab | Change cash-flow assumptions and compare enterprise value across WACC and terminal growth. | [Demo source](docs/valuation.js) |
 | Outreach Review | Approve sample drafts and inspect the batch simulation timeline. | [Demo source](docs/outreach.html) |
 
+## Java projects
+
+| Project | What to try |
+|---|---|
+| [Order Lifecycle Replay](projects/order-lifecycle/) | Replay a partially filled order, then see how the state machine handles overfills, duplicate IDs and cancellation. |
+| [Cash Ladder](projects/cash-ladder/) | Roll cash forward by currency and value date and see how a forecast inflow can coexist with a confirmed funding gap. |
+
+Both projects run with Java 17 and include synthetic sample files. The portfolio checks compile and run them on GitHub Actions.
+
 ## Run locally
 
 Use Python 3.11 (also tested locally with Python 3.9). From this repository root:
