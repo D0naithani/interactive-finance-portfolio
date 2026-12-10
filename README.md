@@ -11,6 +11,14 @@ Four interactive portfolio projects powered by a real Python FastAPI and pandas 
 | M&A SaaS Product Studio | `/#gro` | Stage filters, revenue multiples, probability-weighted deal values, detail and requirements APIs |
 | Founder KPI Operating System | `/#kpi` | Monthly MRR bridge, channel aggregation, CAC, customer churn and compound scenario forecasts |
 
+## Angel Desk · Angel Investor Operations
+
+[View the project and run it locally](angel-desk/) · [2-minute walkthrough](angel-desk/LOOM.md)
+
+Follow a fictional deal from investor commitments through wire reconciliation, signature tracking, AI-assisted follow-up and close. Integer-cent checks flag short wires and duplicate references. The operator approves the exact draft text before a simulated send.
+
+Angel Desk runs separately with Python and SQLite. Drafting can use Apple Intelligence on a supported Mac or a ChatGPT prompt handoff. The demo data is fictional.
+
 ## Run locally
 
 Use Python 3.11 (also tested locally with Python 3.9). From this repository root:
