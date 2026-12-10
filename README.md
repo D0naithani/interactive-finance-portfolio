@@ -13,7 +13,7 @@ Four interactive portfolio projects powered by a real Python FastAPI and pandas 
 
 ## Angel Desk · Angel Investor Operations
 
-[View the project and run it locally](angel-desk/) · [2-minute walkthrough](angel-desk/LOOM.md)
+[View the project and run it locally](angel-desk/)
 
 Follow a fictional deal from investor commitments through wire reconciliation, signature tracking, AI-assisted follow-up and close. Integer-cent checks flag short wires and duplicate references. The operator approves the exact draft text before a simulated send.
 
