@@ -37,7 +37,7 @@ function evaluate(order) {
   ];
 }
 
-if (typeof document !== "undefined") {
+if (typeof document !== "undefined" && document.querySelector("#ticket")) {
   const form = document.querySelector("#ticket");
   const decision = document.querySelector("#decision");
   const checks = document.querySelector("#checks");
@@ -90,3 +90,4 @@ if (typeof document !== "undefined") {
   });
   run();
 }
+

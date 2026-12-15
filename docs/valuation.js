@@ -19,7 +19,7 @@ function valueBusiness({revenue, growth, margin, wacc, terminal}) {
   return {forecast, terminalPv, forecastPv, enterpriseValue:forecastPv + terminalPv};
 }
 
-if (typeof document !== "undefined") {
+if (typeof document !== "undefined" && document.querySelector("#assumptions")) {
   const assumptions = document.querySelector("#assumptions");
   const result = document.querySelector("#valuation");
   const cash = document.querySelector("#cash-flows");
@@ -69,3 +69,4 @@ if (typeof document !== "undefined") {
   });
   run();
 }
+
